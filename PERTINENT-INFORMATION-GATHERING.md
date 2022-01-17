@@ -24,3 +24,10 @@
 |    4.  |voice controlled robot  |audrino uno,texas instrument dual H-bridge motor| 
 |        |                          |drivers,HC-05 bluetooth   module,dcmotor,audrino||        |
 |        |                            |material 101                                    |       |
+
+
+
+![](https://m.media-amazon.com/images/I/71z22cRPeeL._AC_SL1000_.jpg)
+
+Arduino Open-Source Single Board Computer Boards - Arduino Education A000066, The Arduino Uno Board A000066 R3 is a microcontroller board based on the ATmega328. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+
