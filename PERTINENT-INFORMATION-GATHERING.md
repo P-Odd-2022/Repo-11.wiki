@@ -38,4 +38,8 @@ This project Voice Controlled Robotic Vehicle helps to control robot through voi
 ![](https://www.maxphi.com/wp-content/uploads/2017/08/pir-motion-sensor-gsm-security-system-sms-arduino-project.png)
 A burglar alarm system consists of a series of electrical components that are connected to a property. Via sensors and contacts, they detect movement or the opening of doors and windows, upon which a loud alarm is produced to alert those nearby of the unauthorised entry
 
+![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-Vacuum-Cleaning-Rob.jpg)
+
+In this project, an automated vacuum cleaner is designed. It consists of a RC car to which a vacuum cleaner is attached. Ultrasonic sensor is attached to the front of the car which is used to measure the distance if any obstacle is detected. If suppose there is an obstacle, the car changes its course as per the code
+
 
