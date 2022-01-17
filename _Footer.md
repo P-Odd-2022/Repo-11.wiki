@@ -12,7 +12,7 @@
 |5|What should be the size of the device?|2.0 *1.5 *4|Constraint|
 |6|Is the device electric shock proof?|yes|Objective|
 |7| Is the machine user friendly and reliable?|Yes it is. |Objective|
-|8|What other features do you want?|It should be able to detect voice ,move, increase light and sound intensity.|functions|
+|8|What other features do you want?|It should be able to detect voice ,move, increase light and sound intensity. |Function|
 
 
 
