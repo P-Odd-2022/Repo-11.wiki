@@ -39,9 +39,12 @@ PROBLEM DEFINITION 1.1
 
 A device which detects voice and respond accordingly. And also which is user friendly ,low cost, semiautomatic and is trust worthy.
 
+
    1.4 IDENTIFY CONSTRAINTS.
 
+
    list of constraints.
+
 
 |SL.NO| Constraints|
 |---|------|
