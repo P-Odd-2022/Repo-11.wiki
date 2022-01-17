@@ -36,4 +36,6 @@ Arduino Open-Source Single Board Computer Boards - Arduino Education A000066, Th
 This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android applicationapplication
 
 ![](https://www.maxphi.com/wp-content/uploads/2017/08/pir-motion-sensor-gsm-security-system-sms-arduino-project.png)
+A burglar alarm system consists of a series of electrical components that are connected to a property. Via sensors and contacts, they detect movement or the opening of doors and windows, upon which a loud alarm is produced to alert those nearby of the unauthorised entry
+
 
