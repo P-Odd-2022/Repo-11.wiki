@@ -11,8 +11,8 @@
 |4|What should be the cost of device?| less than 3000|Constraint|
 |5|What should be the size of the device?|2.0 *1.5 *4|Constraint|
 |6|Is the device electric shock proof?|yes|Objective|
-|7| Is the machine user friendly and reliable?|Yes it is.|Objective|
-|8|What other features do you want?|It should be abel to detect the voice,move,|functions|
+|7| Is the machine user friendly and reliable?|Yes it is. |Objective|
+|8|What other features do you want?|It should be able to detect voice ,move, increase light and sound intensity.|functions|
 
 
 
@@ -54,4 +54,19 @@ PROBLEM DEFINITION 1.2
 
 A device which detects voice and respond accordingly .And also which is user friendly , low cost, semi automatic and is trust worthy. the cost of the machine should be less than 3000 and must be of the size 2.0 * 1.5 * 4.It must recognize the voice of one person at a time. It should weight around 500gms.
 
+
+  1.5 ESTABLISH FUNCTIONS.
+
+
+   List of functions.
+
+|SL.NO|FUNCTIONS|
+|----|-----|
+|1| Detect voice|
+|2| Movable|
+|3|Adjust sound and light intensity|
+
+  PROBLEM DEFINITION 1.3 
+
+A device which detects voice and respond accordingly. And also which is user friendly ,low cost ,semiautomatic and is trust worthy.The cost of the machine should be less than 3000 and must be of the size 2.0 * 1.5 * 4.It must recognize the voice of one person at a time . It should weight around 500gms.The device must detect the voice, it must be movable ,and it must also adjust sound and light intensity.
 
