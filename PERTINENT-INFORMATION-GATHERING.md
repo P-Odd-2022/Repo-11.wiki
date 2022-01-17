@@ -33,7 +33,7 @@ Arduino Open-Source Single Board Computer Boards - Arduino Education A000066, Th
 
 ![](https://i.ytimg.com/vi/_WldwZdgsMc/maxresdefault.jpg)
 
-This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android application
+This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android applicationapplication
 
-![](https://hacksterio.s3.amazonaws.com/uploads/attachments/1243874/pir_sensor_and_gsm_interfacing_with_arduino_m754kyrsHH.png)
+![](https://www.maxphi.com/wp-content/uploads/2017/08/pir-motion-sensor-gsm-security-system-sms-arduino-project.png)
 
