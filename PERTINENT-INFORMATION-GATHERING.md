@@ -31,3 +31,6 @@
 
 Arduino Open-Source Single Board Computer Boards - Arduino Education A000066, The Arduino Uno Board A000066 R3 is a microcontroller board based on the ATmega328. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 
+![](https://i.ytimg.com/vi/_WldwZdgsMc/maxresdefault.jpg)
+
+This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android application
