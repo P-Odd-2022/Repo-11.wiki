@@ -65,9 +65,9 @@ A device which detects voice and respond accordingly .And also which is user fri
 
 |SL.NO|FUNCTIONS|
 |----|-----|
-|1| Detect voice|
+|1| Detects voice|
 |2| Movable|
-|3|Adjust sound and light intensity|
+|3| It adjusts sound and light intensity|
 
   PROBLEM DEFINITION 1.3 
 
