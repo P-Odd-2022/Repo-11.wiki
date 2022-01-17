@@ -1,8 +1,0 @@
-{|
-!  SL.NO
-!  QUESTIONS
-!  ANSWERS
-!  OBJECTIVE/CONSTRAINTS/FUNCTIONS
-|-
-|  1  ||   2  ||    3||   4
-|}
