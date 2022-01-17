@@ -8,3 +8,6 @@
 |6|Is the device electric shock proof?|yes|Function|
 |7| Is the machine user friendly?|Yes it is.|Objective|
 |8|What other features do you want?|It should be abel to detect the voice,move,|functions|
+
+
+
