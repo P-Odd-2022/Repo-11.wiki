@@ -21,7 +21,7 @@
 |    2.  | smart vacuum cleaner   |                                             |                     |https://youtu.be/hHIIWpZcYNs | 
 |        |                        |                                             |                     |                             |
 |    3.  | musical instrument bot |                                             |                   | https://create.arduino.cc/projecthub/lanmiLab/make-musical-instrument-using-arduino-and-flick-large-e2890b?ref=tag&ref_id=instrument&offset=3 |
-|    4.  |voice controlled robot  |audrino uno,texas instrument dual H-bridge motor| 
+|    4.  |voice controlled robot  |audrino uno,texas instrument dual H-bridge motor|The voice command is converted to text by an app of the android phone and sends necessary data to the microcontroller for controlling robot movement. After receiving the data the robot responses according to the command by performing proper movement to the proper direction according to the voice command 
 |        |                          |drivers,HC-05 bluetooth   module,dcmotor,audrino||        |
 |        |                            |material 101                                    |       |
 
