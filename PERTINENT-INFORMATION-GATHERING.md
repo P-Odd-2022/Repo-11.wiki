@@ -29,6 +29,8 @@
 
 This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android applicationapplication
 
+![](https://atmelcorporation.files.wordpress.com/2015/10/guit.png)
+
 
                                                
 ![](https://www.maxphi.com/wp-content/uploads/2017/08/pir-motion-sensor-gsm-security-system-sms-arduino-project.png)
