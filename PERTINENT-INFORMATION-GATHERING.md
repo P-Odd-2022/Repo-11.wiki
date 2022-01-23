@@ -15,15 +15,15 @@
 
 | SL.NO  |     PROJECT NAME       |            COMPONENENTS/PARTS USED          |   MECHANISM/WORKING |      LINKS    |  
 |--------|------------------------|---------------------------------------------|---------------------|---------------|
-|    1.  |   home security alarm  | audrino UNO, P.I.R sensor module,9V battery |                     |http://studytronics.weebly.com/projects/project-home-security-alarm-system-using-arduino                                        |
-|        |                        | piezo buzzer , breadboard , juniper wires   |     |               |                                  
+|    1.  |   home security alarm  | audrino UNO, P.I.R sensor module,9V battery  piezo buzzer , breadboard , juniper wires |a burglar alarm basically works on the principle of  automatic conversion of energy from one form to other due to variation in parameters such as motion.the burglur alarm circui typically coverts electrical energy into sound energy upon sensing movement                      |http://studytronics.weebly.com/projects/project-home-security-alarm-system-using-arduino                                        |
+|        |                        |  |     |               |                                  
 |        |                        |                                             |                     |               |
 |    2.  | smart vacuum cleaner   |                                             |                     |https://youtu.be/hHIIWpZcYNs | 
 |        |                        |                                             |                     |                             |
 |    3.  | musical instrument bot |                                             |                   | https://create.arduino.cc/projecthub/lanmiLab/make-musical-instrument-using-arduino-and-flick-large-e2890b?ref=tag&ref_id=instrument&offset=3 |
-|    4.  |voice controlled robot  |audrino uno,texas instrument dual H-bridge motor|The voice command is converted to text by an app of the android phone and sends necessary data to the microcontroller for controlling robot movement. After receiving the data the robot responses according to the command by performing proper movement to the proper direction according to the voice command 
-|        |                          |drivers,HC-05 bluetooth   module,dcmotor,audrino||        |
-|        |                            |material 101                                    |       |
+|    4.  |voice controlled robot  |audrino uno,texas instrument dual H-bridge motor drivers,HC-05 bluetooth   module,dcmotor,audrino 101|The voice command is converted to text by an app of the android phone and sends necessary data to the microcontroller for controlling robot movement. After receiving the data the robot responses according to the command by performing proper movement to the proper direction according to the voice command 
+|        |                          |||        |
+|        |                            |                                   |       |
 
 
 
