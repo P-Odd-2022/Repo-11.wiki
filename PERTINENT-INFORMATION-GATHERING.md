@@ -27,16 +27,18 @@
                                              
 ![](https://i.ytimg.com/vi/_WldwZdgsMc/maxresdefault.jpg)
 
-Arduino is programmed to convert hand-waving above 3D gesture Flick board to musical notes and then synthesizes music producing audio
+This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android applicationapplication
 
 ![](https://5.imimg.com/data5/SELLER/Default/2021/12/FY/FW/BE/8699435/dsc-000119-500x500.JPG)
 
 Voice Controlled Wireless Home Automation Based on internet/ Bluetooth/ wi-fi is a project that is integrated system with mobile phone (application) to give the facility to the elderly and the disable people, so that they can easily control home utilities fully Based on their phone through voice command
 
 
-This project Voice Controlled Robotic Vehicle helps to control robot through voice commands received via android application. The integration of control unit with Bluetooth device is done to capture and read the voice commands. The robotic vehicle then operates as per the command received via android applicationapplication
+
 
 ![](https://atmelcorporation.files.wordpress.com/2015/10/guit.png)
+
+Arduino is programmed to convert hand-waving above 3D gesture Flick board to musical notes and then synthesizes music producing audio
 
 
                                                
