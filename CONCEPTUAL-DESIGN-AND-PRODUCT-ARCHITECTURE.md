@@ -3,7 +3,7 @@ MORPHOLOGICAL CHART:
 
 |SL.NO  |FUNCTIONS  |MEAN 1|  MEAN 2| MEAN 3|MEAN 4|
 |------|------|-----|----|------|---|
-|1|Sensor|IR sensor| Ultrasonic sensor |radar sensor |obstacle detecting Sensor|
+|1|Sensor|IR sensor![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)| Ultrasonic sensor![](https://5.imimg.com/data5/SL/IT/HO/SELLER-4282463/ultrasonic-sensor-hc-sr04-500x500.jpg) |radar sensor |obstacle detecting Sensor|
 |2|system control| mobile app |switch |remote control|
 |3|power source |regulator |Dc power supply |battery|
 |4|voice recognition| by smartphone |microphone|
