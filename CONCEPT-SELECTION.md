@@ -2,6 +2,7 @@
 
 |SL.NO|OBJECTIVE|WEIGHTAGE|
 |----|-------|-------|
-| 1. |aesthetics|
-| 2. |
-| 3. |
+| 1. ||
+| 2. | cost
+| 3. | 
+| 4. | portability|
