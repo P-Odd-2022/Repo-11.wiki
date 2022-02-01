@@ -2,7 +2,9 @@
 
 |SL.NO|OBJECTIVE|WEIGHTAGE|
 |----|-------|-------|
-| 1. ||
-| 2. | cost
-| 3. | 
-| 4. | portability|
+| 1. |Cost   |  9    |
+| 2. |Battery|  4    |
+| 3. |Exterior design |8  |
+| 4. |Speed | 7 |
+| 5. |Safety| 6 |
+| 6. |Portability| 5 |
