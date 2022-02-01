@@ -1,4 +1,4 @@
-## weightage of the objectives
+## Weightage of the objectives
 
 |SL.NO|OBJECTIVE|WEIGHTAGE|
 |----|-------|-------|
